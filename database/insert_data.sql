@@ -54,7 +54,7 @@ INSERT INTO livreur (nom) VALUES
 ('Randria Hery'),
 ('Rasoa Fara');
 
-
+-- eo amle 2 le chevauchement
 INSERT INTO panne (id_moto, date_debut, date_fin, description) VALUES
 (1, '2026-11-10', '2026-11-12', 'Problème de frein avant'),
 (2, '2026-11-28', '2026-12-03', 'Crevaison et remplacement pneu'),
