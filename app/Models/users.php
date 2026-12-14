@@ -14,7 +14,7 @@ class User
 
     public function getAllUsers()
     {
-        $sql = "SELECT * FROM users";
+        $sql = "SELECT * FROM livreur ";
 
         $stmt = $this->conn->prepare($sql);
         $stmt->execute();
