@@ -22,8 +22,8 @@
 | Étudiant 2 : |ETU004685|
 | Étudiant 2 : user Git | |
 | SGBD choisi (MySQL ou PostgreSQL) |MySQL|
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git |https://github.com/miora07/ETU004695-ETU004685|
+| Date de dernière mise à jour |14 decembre 2026|
 
 ## Avancement global
 
