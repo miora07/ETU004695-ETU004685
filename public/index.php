@@ -1,16 +1,7 @@
 <?php
-require __DIR__ . '/../vendor/autoload.php';
 
-$config = require __DIR__ . '/../app/config/config.php';
+require_once __DIR__ . '/../app/controllers/UserController.php';
 
-session_start();
+$controller = new UserController();
 
-Flight::register('db', PDO::class, [$config['db_dsn']], function (PDO $pdo) {
-    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
-});
-Flight::set('flight.views.path', $config['views_path']);
-
-require __DIR__ . '/../app/config/routes.php';
-
-Flight::start();
+$controller->index();

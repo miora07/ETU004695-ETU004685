@@ -49,8 +49,8 @@
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Miora | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Fitia| Fait| |
 | [x] | Connexion à la base configurée et testée |Miora | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme |Miora et Fitia | Fait | |
+| [x] | Lecture complète du sujet et liste des questions au besoin |Miora et Fitia | Fait | |
 
 ## 1. Conception de la base de données
 
