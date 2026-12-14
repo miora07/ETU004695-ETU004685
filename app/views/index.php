@@ -12,6 +12,7 @@
     <ul>
         <li><a href="/tournee">Saisir une tournée</a></li>
         <li><a href="/livreurs">Liste des livreurs</a></li>
+        <li><a href="/versementMin">Saisie Versement Minimum</a></li>
     </ul>
 
 </body>
