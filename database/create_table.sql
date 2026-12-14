@@ -1,4 +1,5 @@
-
+CREATE DATABASE livraison;
+USE livraison;
 CREATE TABLE  livreur (
     id_livreur INT AUTO_INCREMENT PRIMARY KEY,
     nom VARCHAR(100) NOT NULL,
