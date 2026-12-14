@@ -106,3 +106,6 @@ CREATE TABLE  salaire (
     CONSTRAINT chk_salaire_montant CHECK (montant_salaire >= 0),
     CONSTRAINT chk_salaire_taux CHECK (taux_applique >= 0 AND taux_applique <= 100)
 ) ;
+
+ALTER TABLE livreur
+MODIFY prenom VARCHAR(100) NULL;

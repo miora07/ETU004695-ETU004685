@@ -16,6 +16,13 @@ INSERT INTO zone (nom, distance_km) VALUES
 ('Ambohijatovo', 3.00),
 ('Ankorondrano', 4.00);
 
+INSERT INTO livreur (nom,prenom) VALUES
+('Rakoto','Jean'),
+('Rabe ','Miora'),
+('Rasoa','Fara'),
+('Randria','Hery'),
+('Rakotomalala','Lina');
+
 
 INSERT INTO tournee (
     id_livreur,
@@ -48,11 +55,6 @@ INSERT INTO tournee (
 (1, 2, 2, 2, '2026-12-07 09:00:00', '2026-12-07 12:30:00', 27000.00, 4000.00);
 
 
-INSERT INTO livreur (nom) VALUES
-('Rakoto Jean'),
-('Rabe Miora'),
-('Randria Hery'),
-('Rasoa Fara');
 
 
 INSERT INTO panne (id_moto, date_debut, date_fin, description) VALUES
