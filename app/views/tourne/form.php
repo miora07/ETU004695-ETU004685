@@ -20,6 +20,11 @@
         name="date_fin"
         required
     >
+    <br>
+    <label>Montant de recette</label>
+    <input type="number"
+    name="recette"
+    required>
 </form>
 </body>
 </html>
