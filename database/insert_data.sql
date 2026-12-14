@@ -1,58 +1,40 @@
-create table moto(
-    id int auto_increment primary key,
-    immatriculation varchar(50),
-    marque varchar(50)
-);
-create table livreur(
-    id int auto_increment primary key,
-    nom varchar(50),
-);
-INSERT INTO livreur (nom) VALUES('Rakoto'),('Randria'),('Rabe'),('Rasoa');
-INSERT INTO moto (immatriculation, marque) VALUES ('1234 TAA', 'Yamaha'),('5678 TAB', 'Honda'),('9012 TAC', 'Suzuki'),('3456 TAD', 'Bajaj');
 
-    CREATE TABLE depot (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        nom VARCHAR(50)
-    );
-    INSERT INTO depot (nom) VALUES
-    ('Dépôt Analakely'),
-    ('Dépôt Ankorondrano');
+INSERT INTO moto (immatriculation, marque, modele) VALUES
+('1234 TAA', 'Yamaha', 'YBR 125'),
+('5678 TAB', 'Honda', 'CG 125'),
+('9012 TAC', 'Suzuki', 'GN 125'),
+('3456 TAD', 'Bajaj', 'Boxer 150');
+
+INSERT INTO depot (nom, adresse) VALUES
+('Dépôt Analakely', 'Analakely, Antananarivo'),
+('Dépôt Ankorondrano', 'Ankorondrano, Antananarivo');
 
 
-    CREATE TABLE zone (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        nom VARCHAR(50)
-    );
+INSERT INTO zone (nom, distance_km) VALUES
+('Analakely', 2.00),
+('Ivandry', 8.00),
+('Ambohijatovo', 3.00),
+('Ankorondrano', 4.00);
 
 
-    INSERT INTO zone (nom) VALUES
-    ('Analakely'),
-    ('Ivandry'),
-    ('Ambohijatovo'),
-    ('Ankorondrano');
+INSERT INTO tournee (
+    id_livreur,
+    id_moto,
+    id_zone,
+    id_depot,
+    date_heure_debut,
+    date_heure_fin,
+    recette,
+    montant_carburant
+) VALUES
+(1, 1, 1, 1, '2026-11-02 08:00:00', '2026-11-02 10:30:00', 20000.00, 3000.00),
+(1, 1, 2, 1, '2026-11-02 13:00:00', '2026-11-02 16:00:00', 15000.00, 4000.00),
+(2, 2, 4, 2, '2026-11-02 09:00:00', '2026-11-02 12:00:00', 25000.00, 3500.00),
+(3, 3, 3, 1, '2026-11-03 08:30:00', '2026-11-03 11:30:00', 30000.00, 4500.00),
+(1, 1, 1, 1, '2026-12-05 08:00:00', '2026-12-05 11:00:00', 18000.00, 3000.00);
 
-    CREATE TABLE distance (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    id_depot INT NOT NULL,
-    id_zone INT NOT NULL,
-    distance_km DECIMAL(5,2) NOT NULL,
-    CONSTRAINT fk_distance_depot FOREIGN KEY (id_depot) REFERENCES depot(id),
-    CONSTRAINT fk_distance_zone FOREIGN KEY (id_zone) REFERENCES zone(id)
-);
-
-INSERT INTO distance (id_depot, id_zone, distance_km) VALUES
-(1, 1, 2),
-(1, 2, 8),
-(1, 3, 3),
-(2, 2, 4),
-(2, 1, 6);
-
-CREATE TABLE tournee (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    date_tournee DATE NOT NULL,
-    id_livreur INT NOT NULL,
-    id_moto INT NOT NULL,
-    recette INT NOT NULL,
-    CONSTRAINT fk_tournee_livreur FOREIGN KEY (id_livreur) REFERENCES livreur(id_livreur),
-    CONSTRAINT fk_tournee_moto FOREIGN KEY (id_moto) REFERENCES moto(id)
-) ENGINE=InnoDB;
+INSERT INTO livreur (nom) VALUES
+('Rakoto Jean'),
+('Rabe Miora'),
+('Randria Hery'),
+('Rasoa Fara');
