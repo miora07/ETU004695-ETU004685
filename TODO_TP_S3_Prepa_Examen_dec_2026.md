@@ -48,7 +48,7 @@
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Miora | Fait | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Fitia| Fait| |
-| [x] | Connexion à la base configurée et testée |Miora | Bloquee | |
+| [x] | Connexion à la base configurée et testée |Miora | Fait | |
 | [x] | Répartition des tâches entre les deux membres du binôme |Miora et Fitia | Fait | |
 | [x] | Lecture complète du sujet et liste des questions au besoin |Miora et Fitia | Fait | |
 

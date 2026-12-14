@@ -10,16 +10,16 @@
 
     <table border="1">
         <tr>
-            <th>ID</th>
             <th>Nom</th>
-            <th>Email</th>
+            <th>Prenom</th>
+            <th>Telephone</th>
         </tr>
 
         <?php foreach ($users as $u): ?>
             <tr>
-                <td><?= htmlspecialchars($u['id']) ?></td>
                 <td><?= htmlspecialchars($u['nom']) ?></td>
-                <td><?= htmlspecialchars($u['email']) ?></td>
+                <td><?= htmlspecialchars($u['prenom']) ?></td>
+                <td><?= htmlspecialchars($u['telephone']) ?></td>
             </tr>
         <?php endforeach; ?>
 

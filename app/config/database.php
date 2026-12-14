@@ -2,7 +2,7 @@
 
 class Database
 {
-    private $host = "localhost";
+    private $host = "127.0.01";
     private $dbname = "livraison";
     private $username = "root";
     private $password = "";
