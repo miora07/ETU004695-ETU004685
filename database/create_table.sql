@@ -67,6 +67,25 @@ CREATE TABLE  tournee (
     CONSTRAINT chk_tournee_recette CHECK (recette >= 0),
     CONSTRAINT chk_tournee_carburant CHECK (montant_carburant >= 0)
 ) ;
+CREATE TABLE tournee (
+    id_tournee INT AUTO_INCREMENT PRIMARY KEY,
+    id_livreur INT NOT NULL,
+    id_moto INT NOT NULL,
+    id_zone INT NOT NULL,
+    id_depot INT NOT NULL,
+    date_heure_debut DATETIME NOT NULL,
+    date_heure_fin DATETIME NOT NULL,
+    recette DECIMAL(12,2) NOT NULL,
+    montant_carburant DECIMAL(12,2) NOT NULL,
+    CONSTRAINT fk_tournee_livreur FOREIGN KEY (id_livreur) REFERENCES livreur(id_livreur),
+    CONSTRAINT fk_tournee_moto FOREIGN KEY (id_moto) REFERENCES moto(id_moto),
+    CONSTRAINT fk_tournee_zone FOREIGN KEY (id_zone) REFERENCES zone(id_zone),
+    CONSTRAINT fk_tournee_depot FOREIGN KEY (id_depot) REFERENCES depot(id_depot),
+    CONSTRAINT fk_tournee_trajet FOREIGN KEY (id_depot, id_zone) REFERENCES trajet(id_depot, id_zone),
+    CONSTRAINT chk_tournee_dates CHECK (date_heure_fin >= date_heure_debut),
+    CONSTRAINT chk_tournee_recette CHECK (recette >= 0),
+    CONSTRAINT chk_tournee_carburant CHECK (montant_carburant >= 0)
+);
 
 CREATE TABLE  panne (
     id_panne INT AUTO_INCREMENT PRIMARY KEY,
