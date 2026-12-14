@@ -1,7 +1,7 @@
-<?php
+<!-- <?php
 ini_set('display_errors', 1);
 error_reporting(E_ALL);
-?>
+?> -->
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -41,8 +41,8 @@ echo "Le formulaire fonctionne !";
         <label>Choisir une moto :</label>
         <select name="moto" required>
             <?php foreach ($motos as $moto): ?>
-                <option value="<?= htmlspecialchars($moto['marque']) ?>">
-                    <?= htmlspecialchars($moto['marque']) ?>
+                <option value="<?= htmlspecialchars($moto['id_moto']) ?>">
+                    <?= htmlspecialchars($moto['marque'] . ' ' . $moto['modele'] . ' (' . $moto['immatriculation'] . ')') ?>
                 </option>
             <?php endforeach; ?>
         </select>
