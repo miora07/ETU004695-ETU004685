@@ -21,10 +21,17 @@
         required
     >
     <br>
-    <label>Montant de recette</label>
+    <label>Montant de recette:</label>
     <input type="number"
     name="recette"
     required>
+    <br>
+    <label>Montant de carburant (Ar) :</label>
+    <input
+        type="number"
+        name="carburant"
+        required
+    >
 </form>
 </body>
 </html>
