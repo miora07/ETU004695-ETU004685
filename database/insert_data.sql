@@ -33,8 +33,32 @@ INSERT INTO tournee (
 (3, 3, 3, 1, '2026-11-03 08:30:00', '2026-11-03 11:30:00', 30000.00, 4500.00),
 (1, 1, 1, 1, '2026-12-05 08:00:00', '2026-12-05 11:00:00', 18000.00, 3000.00);
 
+-- cas particulier: motodifferent:
+INSERT INTO tournee (
+    id_livreur,
+    id_moto,
+    id_zone,
+    id_depot,
+    date_heure_debut,
+    date_heure_fin,
+    recette,
+    montant_carburant
+) VALUES
+(1, 1, 1, 1, '2026-12-06 08:00:00', '2026-12-06 11:30:00', 22000.00, 3500.00),
+(1, 2, 2, 2, '2026-12-07 09:00:00', '2026-12-07 12:30:00', 27000.00, 4000.00);
+
+
 INSERT INTO livreur (nom) VALUES
 ('Rakoto Jean'),
 ('Rabe Miora'),
 ('Randria Hery'),
 ('Rasoa Fara');
+
+
+INSERT INTO panne (id_moto, date_debut, date_fin, description) VALUES
+(1, '2026-11-10', '2026-11-12', 'Problème de frein avant'),
+(2, '2026-11-28', '2026-12-03', 'Crevaison et remplacement pneu'),
+(3, '2026-12-05', '2026-12-07', 'Changement batterie et bougie'),
+(4, '2026-12-10', '2026-12-11', 'Réglage chaîne et embrayage');
+
+

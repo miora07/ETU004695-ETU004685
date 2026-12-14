@@ -75,8 +75,8 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Au moins 4 motos et 4 livreurs |Miora | Fait | |
 | [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |Miora | Fait | |
 | [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |Miora | Fait | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |Miora|fait| |
+| [x] | Pannes insérées, dont une qui chevauche deux mois |Miora | Fait | |
 
 ## 3. Saisie des tournées
 
