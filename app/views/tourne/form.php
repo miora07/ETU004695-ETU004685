@@ -13,6 +13,7 @@
         name="date_debut"
         required
     >
+    <br>
     <label>Date et heure de fin :</label>
     <input
         type="datetime-local"
