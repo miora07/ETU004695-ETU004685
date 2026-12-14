@@ -1,8 +1,8 @@
 <?php
 
-require_once __DIR__ . '/../models/User.php';
+require_once __DIR__ . '/../Models/users.php';
 
-class UserController
+class userController
 {
     public function index()
     {
