@@ -17,10 +17,10 @@
 |---|---|
 | Étudiant 1 : |Andriamaromanana Miora|
 | Étudiant 1 : |ETU004695|
-| Étudiant 1 : user Git | |
+| Étudiant 1 : |miora07|
 | Étudiant 2 : |Solofonirina Sitraka Ny Aina Fitia|
 | Étudiant 2 : |ETU004685|
-| Étudiant 2 : user Git | |
+| Étudiant 2 : |aina-fitia|
 | SGBD choisi (MySQL ou PostgreSQL) |MySQL|
 | Lien du dépôt Git |https://github.com/miora07/ETU004695-ETU004685|
 | Date de dernière mise à jour |14 decembre 2026|
