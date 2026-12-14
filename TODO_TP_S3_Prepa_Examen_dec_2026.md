@@ -116,7 +116,7 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Saisie du versement minimum par moto | |Fait| |
+| [] | Saisie du versement minimum par moto | || |
 | [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
 | [x] | Règle : 25 % du versement si versement ≥ minimum | | Fait | |
 | [x] | Règle : 8 % du versement si versement < minimum | |Fait | |
