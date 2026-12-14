@@ -65,10 +65,56 @@ JOIN zone z
 
 
  2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant 
+CREATE VIEW vue_benefice_par_moto AS
+SELECT
+    t.id_moto,
+    SUM(t.recette - t.montant_carburant) AS total_benefice
+FROM tournee t
+GROUP BY t.id_moto;
+
+SELECT
+    m.id_moto,
+    m.marque,
+    m.modele,
+    v.total_benefice
+FROM vue_benefice_par_moto v
+JOIN moto m
+    ON v.id_moto = m.id_moto;
 
 
- 
  3. Total du montant bénéfice par jour
+CREATE VIEW vue_benefice_par_jour AS
+SELECT
+    DATE(t.date_heure_debut) AS jour,
+    SUM(t.recette - t.montant_carburant) AS total_benefice
+FROM tournee t
+GROUP BY DATE(t.date_heure_debut);
+
+SELECT
+    jour,
+    total_benefice
+FROM vue_benefice_par_jour;
 
  4. Tournées les plus rentables par jour 
+CREATE VIEW vue_benefice_tournee AS
+SELECT
+    t.id_tournee,
+    DATE(t.date_heure_debut) AS jour,
+    t.id_moto,
+    t.recette,
+    t.montant_carburant,
+    (t.recette - t.montant_carburant) AS benefice
+FROM tournee t;
 
+CREATE VIEW vue_meilleur_benefice_par_jour AS
+SELECT
+    jour,
+    MAX(benefice) AS meilleur_benefice
+FROM vue_benefice_tournee
+GROUP BY jour;
+
+SELECT *
+FROM vue_benefice_tournee v1
+JOIN vue_meilleur_benefice_par_jour v2
+    ON v1.jour = v2.jour
+    AND v1.benefice = v2.meilleur_benefice;
