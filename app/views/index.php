@@ -12,6 +12,10 @@
     <ul>
         <li><a href="/tournee">Saisir une tournée</a></li>
         <li><a href="/livreurs">Liste des livreurs</a></li>
+        <li><a href="/versementMin">Saisie Versement Minimum</a></li>
+        <li><a href="/versementJour">Voir le versement du jour</a></li>
+        <li><a href="/pourcentage">Modifier les pourcentages</a></li>
+        <li><a href="/salaireJournalier">Voir le salaire journalier de chaque livreur</a></li>
     </ul>
 
 </body>

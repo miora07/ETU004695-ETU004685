@@ -116,11 +116,11 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | | À faire | |
-| [ ] | Règle : 8 % du versement si versement < minimum | | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
+| [x] | Saisie du versement minimum par moto |Fitia|Fait| |
+| [x] | Versement du jour = total des recettes de la moto pour la journée || | |
+| [x] | Règle : 25 % du versement si versement ≥ minimum |Fitia | Fait | |
+| [x] | Règle : 8 % du versement si versement < minimum |Fitia|Fait | |
+| [x] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
 | [ ] | Affichage du salaire journalier de chaque livreur | | À faire | |
 | [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | |
 

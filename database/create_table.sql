@@ -109,3 +109,9 @@ CREATE TABLE  salaire (
 
 ALTER TABLE livreur
 MODIFY prenom VARCHAR(100) NULL;
+
+ALTER TABLE bareme_salaire 
+DROP FOREIGN KEY fk_bareme_moto;
+
+ALTER TABLE bareme_salaire
+DROP COLUMN id_moto;
