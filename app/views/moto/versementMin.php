@@ -15,14 +15,7 @@
                required>
         <br>
     <p>Montant du versement minimum : <input type="number" min="0" value="10000" name="versementMinimum"></p>
-            <label>Choisir une moto :</label>
-        <select name="moto" required>
-            <?php foreach ($motos as $moto): ?>
-                <option value="<?= htmlspecialchars($moto['id_moto']) ?>">
-                    <?= htmlspecialchars($moto['marque'] . ' ' . $moto['modele'] . ' (' . $moto['immatriculation'] . ')') ?>
-                </option>
-            <?php endforeach; ?>
-        </select>
+        
 
         <button type="submit">Enregistrer</button>
     </form>

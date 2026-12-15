@@ -26,6 +26,21 @@ Flight::route('GET /tournee', function() {
 Flight::route('GET /versementMin', function() {
     Flight::render('moto/versementMin', ['motos' => getMotos()]);
 });
-  Flight::route('POST /versementMin',  [MotoController::class, 'ajouter']);
+Flight::route('POST /versementMin',  [MotoController::class, 'ajouter']);
 
+
+Flight::route('GET /versementJour', function() {
+    Flight::render('moto/versementJour', ['motos' => getMotos() , 'versementJour'=>"..."]);
+});
+Flight::route('POST /versementJour',  [MotoController::class, 'voirVersement']);
+
+
+Flight::route('GET /pourcentage', function() {
+    Flight::render('salaire/pourcentage');
+});
+Flight::route('POST /pourcentage', [MotoController::class, 'updatePourcentage'] );
+
+Flight::route('GET /salaireJournalier' ,function() {
+    Flight::render('salaire/salaireJournalier');
+});
 Flight::set('flight.debug',true);
