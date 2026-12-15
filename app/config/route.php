@@ -17,5 +17,10 @@ Flight::route('GET /livreurs', function() {
 });
 
 Flight::route('GET /tournee', function() {
-    Flight::render('tourne/form', ['motos' => getMotos()]);
+    Flight::render('tourne/form', ['motos' => getMotos(), 'zones' => getZone(),'depot' => getDepot(),'livreur' => getLivreur()]);
+});
+Flight::route('POST /tournee', function() {
+    enregistrer($_POST['livreur'],$_POST['moto'],$_POST['zone'],
+                $_POST['depot'],$_POST['date_debut'],$_POST['date_fin'],
+                $_POST['recette'],$_POST['carburant']);
 });

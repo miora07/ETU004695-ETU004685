@@ -1,7 +1,4 @@
-<!-- <?php
-ini_set('display_errors', 1);
-error_reporting(E_ALL);
-?> -->
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -11,7 +8,7 @@ error_reporting(E_ALL);
 </head>
 <body>
 
-    <form method="POST">
+    <form method="POST" action="/tournee">
         <label>Date et heure de début :</label>
         <input type="datetime-local"
                name="date_debut"
@@ -34,9 +31,6 @@ error_reporting(E_ALL);
         <input type="number" name="carburant" required>
         <br>
 
-        <?php
-echo "Le formulaire fonctionne !";
-        ?>
 
         <label>Choisir une moto :</label>
         <select name="moto" required>
@@ -46,7 +40,39 @@ echo "Le formulaire fonctionne !";
                 </option>
             <?php endforeach; ?>
         </select>
+            <br>
+            
+        <label>Choisir une zone :</label>
+        <select name="zone" required>
+            <?php foreach ($zones as $zone): ?>
+                <option value="<?= htmlspecialchars($zone['id_zone']) ?>">
+                    <?= htmlspecialchars($zone['nom']) ?>
+                </option>
+            <?php endforeach; ?>
+        </select>
 
+        <br>
+         <label>Choisir un dépot :</label>
+        <select name="depot" required>
+            <?php foreach ($depot as $depot): ?>
+                <option value="<?= htmlspecialchars($depot['id_depot']) ?>">
+                    <?= htmlspecialchars($depot['nom']) ?>
+                </option>
+            <?php endforeach; ?>
+        </select>
+        <br>
+         <label>Choisir un livreur :</label>
+        <select name="livreur" required>
+            <?php foreach ($livreur as $livreur): ?>
+                <option value="<?= htmlspecialchars($livreur['id_livreur']) ?>">
+                    <?= htmlspecialchars($livreur['nom']) ?>
+                </option>
+            <?php endforeach; ?>
+        </select>
+
+
+            <br>
+                <input type="submit" value="Enregistrer">
     </form>
 
     <script>
